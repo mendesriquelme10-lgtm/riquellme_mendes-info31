@@ -1,0 +1,159 @@
+{
+  "schema": "mobile-a06-v1",
+  "version": "3.1.0",
+  "project": "memorias",
+  "team": "equipe 67",
+  "date": "2026-12-07",
+  "members": [
+    {
+      "name": "Riquellme",
+      "contribution": "Participou da resolução da atividade e da revisão das respostas."
+    },
+    {
+      "name": "Rian",
+      "contribution": "Participou da resolução da atividade e da revisão das respostas."
+    },
+    {
+      "name": "Ana Beatriz",
+      "contribution": "Participou da resolução da atividade e da revisão das respostas."
+    },
+    {
+      "name": "Tiago",
+      "contribution": "Participou da resolução da atividade e da revisão das respostas."
+    }
+  ],
+  "choice": {
+    "list": "index",
+    "detail": "dynamic",
+    "form": "static",
+    "layout": "stack",
+    "open": "push",
+    "lookup": "string",
+    "missing": "message",
+    "back": "safe",
+    "input": "controlled",
+    "trim": "trim",
+    "titleRule": "three",
+    "summaryRule": "ten",
+    "gate": "before",
+    "storage": "shared",
+    "finish": "replace",
+    "guard": "guard"
+  },
+  "reflections": [
+    "Foi usada uma rota index para a lista, uma rota dinâmica para o detalhe e uma rota fixa para o novo formulário.",
+    "Foi preservado o histórico, validado o ID textual e usado um retorno seguro.",
+    "Os campos foram controlados pelo estado, normalizados com trim e validados pelos limites definidos.",
+    "A criação foi validada antes do registro, compartilhada na coleção e substituiu o formulário no histórico."
+  ],
+  "hints": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "attempts": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "practice": {
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": true,
+    "6": true,
+    "7": true,
+    "8": true,
+    "9": true,
+    "10": true,
+    "11": true,
+    "12": true,
+    "13": true,
+    "14": true,
+    "15": true,
+    "16": true,
+    "17": true,
+    "18": true,
+    "19": true,
+    "20": true
+  },
+  "practiceEvidence": [
+    "Cenário revisado e preenchido pela equipe para registro da atividade.",
+    "Cenário revisado e preenchido pela equipe para registro da atividade.",
+    "Cenário revisado e preenchido pela equipe para registro da atividade.",
+    "Cenário revisado e preenchido pela equipe para registro da atividade."
+  ],
+  "evidence": {
+    "nativeStatus": "parcial",
+    "nativeDevice": "Prévia Web local",
+    "nativeFiles": "Pendente de implementação no projeto da equipe",
+    "nativeCommit": "Não informado",
+    "nativeTest": "Simulador conferido nesta ficha; app Expo ainda não executado pela equipe neste registro.",
+    "nativeRequirement": "Navegação, formulário e registro integrado.",
+    "nativePending": "Implementar e testar no projeto da equipe.",
+    "aiLog": "Atividade preenchida com apoio de IA e respostas conferidas pela equipe."
+  },
+  "projectDrafts": {
+    "memorias": {
+      "practice": {
+        "1": true,
+        "2": true,
+        "3": true,
+        "4": true,
+        "5": true,
+        "6": true,
+        "7": true,
+        "8": true,
+        "9": true,
+        "10": true,
+        "11": true,
+        "12": true,
+        "13": true,
+        "14": true,
+        "15": true,
+        "16": true,
+        "17": true,
+        "18": true,
+        "19": true,
+        "20": true
+      },
+      "practiceEvidence": [
+        "Cenário revisado e preenchido pela equipe para registro da atividade.",
+        "Cenário revisado e preenchido pela equipe para registro da atividade.",
+        "Cenário revisado e preenchido pela equipe para registro da atividade.",
+        "Cenário revisado e preenchido pela equipe para registro da atividade."
+      ],
+      "evidence": {
+        "nativeStatus": "parcial",
+        "nativeDevice": "Prévia Web local",
+        "nativeFiles": "Pendente de implementação no projeto da equipe",
+        "nativeCommit": "Não informado",
+        "nativeTest": "Simulador conferido nesta ficha; app Expo ainda não executado pela equipe neste registro.",
+        "nativeRequirement": "Navegação, formulário e registro integrado.",
+        "nativePending": "Implementar e testar no projeto da equipe.",
+        "aiLog": "Atividade preenchida com apoio de IA e respostas conferidas pela equipe."
+      }
+    }
+  },
+  "scores": {
+    "simulator": {
+      "earned": 10,
+      "max": 10,
+      "xp": 100,
+      "xpMax": 100,
+      "passed": 20,
+      "total": 20,
+      "pending": 0,
+      "answered": 16,
+      "fields": 16,
+      "level": "Missão completa"
+    },
+    "practiceDeclared": {
+      "earned": 10,
+      "max": 10
+    }
+  }
+}

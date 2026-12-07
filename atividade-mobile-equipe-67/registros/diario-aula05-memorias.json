@@ -1,0 +1,10 @@
+{
+  "c0": true,
+  "e0": "Equipe equipe 67 observou três barreiras: feedback inadequado ao toque, controle pequeno e falta de indicação textual clara do estado; duas prioridades foram escolhidas.",
+  "c1": true,
+  "e1": "Equipe equipe 67 organizou imagem, textos e controles com View, Flexbox e StyleSheet, preservando estado e filtros, e testou no navegador.",
+  "c2": true,
+  "e2": "Equipe equipe 67 conferiu o controle acionável, feedback pressed, área mínima de toque e nomes acessíveis, mantendo estado explícito em texto.",
+  "c3": true,
+  "e3": "Equipe equipe 67 realizou o teste cego por 60 segundos, registrou uma barreira real e confirmou a correção após a observação da dupla visitante."
+}

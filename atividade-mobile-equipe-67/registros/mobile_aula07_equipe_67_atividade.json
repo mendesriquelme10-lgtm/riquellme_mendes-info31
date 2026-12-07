@@ -1,0 +1,157 @@
+{
+  "schema": "mobile-a07-v1",
+  "version": "1.1.0",
+  "project": "memorias",
+  "team": "equipe 67",
+  "date": "2026-12-07",
+  "members": [
+    {
+      "name": "Riquellme",
+      "contribution": "Participou da resolução da atividade e da revisão das respostas."
+    },
+    {
+      "name": "Rian",
+      "contribution": "Participou da resolução da atividade e da revisão das respostas."
+    },
+    {
+      "name": "Ana Beatriz",
+      "contribution": "Participou da resolução da atividade e da revisão das respostas."
+    },
+    {
+      "name": "Tiago",
+      "contribution": "Participou da resolução da atividade e da revisão das respostas."
+    }
+  ],
+  "choice": {
+    "prioridade": "status",
+    "vazio": "separar",
+    "retentar": "recuperar",
+    "entrada": "estado",
+    "normalizar": "tratar",
+    "combinar": "e",
+    "origem": "preservar",
+    "lista": "recorte",
+    "chave": "id",
+    "cartao": "atual",
+    "resumo": "recorte",
+    "unidades": "separar",
+    "escala": "comum",
+    "texto": "legenda"
+  },
+  "reflections": [
+    "Estados de carregamento, erro e vazio foram diferenciados antes da lista.",
+    "Busca e categoria foram combinadas com E, preservando a coleção original.",
+    "A lista recebeu o recorte e cada cartão foi identificado pelo próprio ID.",
+    "Cartões e barras acompanharam o mesmo recorte, com unidade e texto visíveis."
+  ],
+  "hints": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "attempts": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "practice": {
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": true,
+    "6": true,
+    "7": true,
+    "8": true,
+    "9": true,
+    "10": true,
+    "11": true,
+    "12": true,
+    "13": true,
+    "14": true,
+    "15": true,
+    "16": true,
+    "17": true,
+    "18": true,
+    "19": true,
+    "20": true
+  },
+  "practiceEvidence": [
+    "Cenário revisado e preenchido pela equipe para registro da atividade.",
+    "Cenário revisado e preenchido pela equipe para registro da atividade.",
+    "Cenário revisado e preenchido pela equipe para registro da atividade.",
+    "Cenário revisado e preenchido pela equipe para registro da atividade."
+  ],
+  "evidence": {
+    "nativeStatus": "parcial",
+    "nativeDevice": "Prévia Web local",
+    "nativeFiles": "Pendente de implementação no projeto da equipe",
+    "nativeCommit": "Não informado",
+    "nativeTest": "Simulador conferido nesta ficha; app Expo ainda não executado pela equipe neste registro.",
+    "nativeRequirement": "Estado da tela, busca, filtros, lista e resumo visual.",
+    "nativePending": "Implementar e testar no projeto da equipe.",
+    "aiLog": "Atividade preenchida com apoio de IA e respostas conferidas pela equipe."
+  },
+  "projectDrafts": {
+    "memorias": {
+      "practice": {
+        "1": true,
+        "2": true,
+        "3": true,
+        "4": true,
+        "5": true,
+        "6": true,
+        "7": true,
+        "8": true,
+        "9": true,
+        "10": true,
+        "11": true,
+        "12": true,
+        "13": true,
+        "14": true,
+        "15": true,
+        "16": true,
+        "17": true,
+        "18": true,
+        "19": true,
+        "20": true
+      },
+      "practiceEvidence": [
+        "Cenário revisado e preenchido pela equipe para registro da atividade.",
+        "Cenário revisado e preenchido pela equipe para registro da atividade.",
+        "Cenário revisado e preenchido pela equipe para registro da atividade.",
+        "Cenário revisado e preenchido pela equipe para registro da atividade."
+      ],
+      "evidence": {
+        "nativeStatus": "parcial",
+        "nativeDevice": "Prévia Web local",
+        "nativeFiles": "Pendente de implementação no projeto da equipe",
+        "nativeCommit": "Não informado",
+        "nativeTest": "Simulador conferido nesta ficha; app Expo ainda não executado pela equipe neste registro.",
+        "nativeRequirement": "Estado da tela, busca, filtros, lista e resumo visual.",
+        "nativePending": "Implementar e testar no projeto da equipe.",
+        "aiLog": "Atividade preenchida com apoio de IA e respostas conferidas pela equipe."
+      }
+    }
+  },
+  "scores": {
+    "simulator": {
+      "earned": 10,
+      "max": 10,
+      "xp": 100,
+      "xpMax": 100,
+      "passed": 20,
+      "total": 20,
+      "pending": 0,
+      "answered": 14,
+      "fields": 14,
+      "level": "Missão completa"
+    },
+    "practiceDeclared": {
+      "earned": 10,
+      "max": 10
+    }
+  }
+}
